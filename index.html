@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Musical</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="img/capa2.png" alt="capa">
+    </header>
+
+    <main class="quiz-section">
+        <h1>Quiz - Quem canta essa música?</h1>
+        <form id="quiz-form">
+            <section class="questoes">
+                <h3>1- “🎵 Quem sabe ainda sou uma garotinha, esperando o ônibus da escola sozinha...”</h3>
+                <label><input type="radio" name="q1" value="A" onclick="desabilitarOptions('q1'), playSound()" required>
+                    A-) Angela Ro Ro
+                </label><br>
+                <label><input type="radio" name="q1" value="B" onclick="desabilitarOptions('q1'), playSound()" required>
+                    B-) Rita Lee
+                </label><br>
+                <label><input type="radio" name="q1" value="C" onclick="desabilitarOptions('q1'), playSound()" required>
+                    C-) Cássia Eller
+                </label><br>
+                <label><input type="radio" name="q1" value="D" onclick="desabilitarOptions('q1'), playSound()" required>
+                    D-) Marisa Monte
+                </label><br>
+                <label><input type="radio" name="q1" value="E" onclick="desabilitarOptions('q1'), playSound()" required>
+                    E-) Vanessa da Mata
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>2- "🎵 That's my baby, she's iconic, iPhone case, lip gloss on it..."</h3>
+                <label><input type="radio" name="q2" value="A" onclick="desabilitarOptions('q2'), playSound()" required>
+                    A-) Eminem
+                </label><br>
+                <label><input type="radio" name="q2" value="B" onclick="desabilitarOptions('q2'), playSound()" required>
+                    B-) Shawn Mendes
+                </label><br>
+                <label><input type="radio" name="q2" value="C" onclick="desabilitarOptions('q2'), playSound()" required>
+                    C-) Kanye West
+                </label><br>
+                <label><input type="radio" name="q2" value="D" onclick="desabilitarOptions('q2'), playSound()" required>
+                    D-) Justin Bieber
+                </label><br>
+                <label><input type="radio" name="q2" value="E" onclick="desabilitarOptions('q2'), playSound()" required>
+                    E-) Conan Gray
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>3- "🎵 Eu te queria a vida toda, te confesso, por mim, a gente nem precisa mais da estrada..."</h3>
+                <label><input type="radio" name="q3" value="A" onclick="desabilitarOptions('q3'), playSound()" required>
+                    A-) Anavitória
+                </label><br>
+                <label><input type="radio" name="q3" value="B" onclick="desabilitarOptions('q3'), playSound()" required>
+                    B-) Rubel
+                </label><br>
+                <label><input type="radio" name="q3" value="C" onclick="desabilitarOptions('q3'), playSound()" required>
+                    C-) Melim
+                </label><br>
+                <label><input type="radio" name="q3" value="D" onclick="desabilitarOptions('q3'), playSound()" required>
+                    D-) Jão
+                </label><br>
+                <label><input type="radio" name="q3" value="E" onclick="desabilitarOptions('q3'), playSound()" required>
+                    E-) Lagum
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>4- “🎵 She’s got a smile that it seems to me reminds me of childhood memories...”</h3>
+                <label><input type="radio" name="q4" value="A" onclick="desabilitarOptions('q4'), playSound()" required>
+                    A-) Nirvana
+                </label><br>
+                <label><input type="radio" name="q4" value="B" onclick="desabilitarOptions('q4'), playSound()" required>
+                    B-) Guns N' Roses
+                </label><br>
+                <label><input type="radio" name="q4" value="C" onclick="desabilitarOptions('q4'), playSound()" required>
+                    C-) Bon Jovi
+                </label><br>
+                <label><input type="radio" name="q4" value="D" onclick="desabilitarOptions('q4'), playSound()" required>
+                    D-) Oasis
+                </label><br>
+                <label><input type="radio" name="q4" value="E" onclick="desabilitarOptions('q4'), playSound()" required>
+                    E-) Taylor Swift
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>5- “🎵 E todas as horas que o tempo tem pra me conceder, são tuas, até morrer”</h3>
+                <label><input type="radio" name="q5" value="A" onclick="desabilitarOptions('q5'), playSound()" required>
+                    A-) Caetano Veloso
+                </label><br>
+                <label><input type="radio" name="q5" value="B" onclick="desabilitarOptions('q5'), playSound()" required>
+                    B-) Gal Costa
+                </label><br>
+                <label><input type="radio" name="q5" value="C" onclick="desabilitarOptions('q5'), playSound()" required>
+                    C-) Jorge Ben Jr
+                </label><br>
+                <label><input type="radio" name="q5" value="D" onclick="desabilitarOptions('q5'), playSound()" required>
+                    D-) Gilberto Gil
+                </label><br>
+                <label><input type="radio" name="q5" value="E" onclick="desabilitarOptions('q5'), playSound()" required>
+                    E-) Djavan
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>6- “🎵 You'd have to stop the world just to stop the feeling...”</h3>
+                <label><input type="radio" name="q6" value="A" onclick="desabilitarOptions('q6'), playSound()" required>
+                    A-) Chappel Roan
+                </label><br>
+                <label><input type="radio" name="q6" value="B" onclick="desabilitarOptions('q6'), playSound()" required>
+                    B-) Troye Sivan
+                </label><br>
+                <label><input type="radio" name="q6" value="C" onclick="desabilitarOptions('q6'), playSound()" required>
+                    C-) Olivia Rodrigo
+                </label><br>
+                <label><input type="radio" name="q6" value="D" onclick="desabilitarOptions('q6'), playSound()" required>
+                    D-) Lorde
+                </label><br>
+                <label><input type="radio" name="q6" value="E" onclick="desabilitarOptions('q6'), playSound()" required>
+                    E-) Vanessa da Mata
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>7- "🎵 Eu finjo, vou fazendo meu teatro e te faço de palhaço, pra te dominar..."</h3>
+                <label><input type="radio" name="q7" value="A" onclick="desabilitarOptions('q7'), playSound()" required>
+                    A-) Luísa Sonza
+                </label><br>
+                <label><input type="radio" name="q7" value="B" onclick="desabilitarOptions('q7'), playSound()" required>
+                    B-) Pabllo Vitar
+                </label><br>
+                <label><input type="radio" name="q7" value="C" onclick="desabilitarOptions('q7'), playSound()" required>
+                    C-) Anitta
+                </label><br>
+                <label><input type="radio" name="q7" value="D" onclick="desabilitarOptions('q7'), playSound()" required>
+                    D-) Ludmilla
+                </label><br>
+                <label><input type="radio" name="q7" value="E" onclick="desabilitarOptions('q7'), playSound()" required>
+                    E-) Gloria Groove
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>8- "🎵 Don't bring me to tears when I just did my makeup so nice..."</h3>
+                <label><input type="radio" name="q8" value="A" onclick="desabilitarOptions('q8'), playSound()" required>
+                    A-) Billie Eilish
+                </label><br>
+                <label><input type="radio" name="q8" value="B" onclick="desabilitarOptions('q8'), playSound()" required>
+                    B-) Sabrina Carpenter
+                </label><br>
+                <label><input type="radio" name="q8" value="C" onclick="desabilitarOptions('q8'), playSound()" required>
+                    C-) Ariana Grande
+                </label><br>
+                <label><input type="radio" name="q8" value="D" onclick="desabilitarOptions('q8'), playSound()" required>
+                    D-) Taylor Swift
+                </label><br>
+                <label><input type="radio" name="q8" value="E" onclick="desabilitarOptions('q8'), playSound()" required>
+                    E-) Selena Gomez
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>9- "🎵 Às vezes, no silêncio da noite, eu fico imaginando nós dois..."</h3>
+                <label><input type="radio" name="q9" value="A" onclick="desabilitarOptions('q9'), playSound()" required>
+                    A-) Gilberto Gil
+                </label><br>
+                <label><input type="radio" name="q9" value="B" onclick="desabilitarOptions('q9'), playSound()" required>
+                    B-) Milton Nascimento
+                </label><br>
+                <label><input type="radio" name="q9" value="C" onclick="desabilitarOptions('q9'), playSound()" required>
+                    C-) Caetano Veloso
+                </label><br>
+                <label><input type="radio" name="q9" value="D" onclick="desabilitarOptions('q9'), playSound()" required>
+                    D-) Chico Buarque
+                </label><br>
+                <label><input type="radio" name="q9" value="E" onclick="desabilitarOptions('q9'), playSound()" required>
+                    E-) Jorge Ben Jr
+                </label><br>
+            </section>
+
+            <section class="questoes">
+                <h3>10- "🎵 I know you're somewhere out there somewhere far away..."</h3>
+                <label><input type="radio" name="q10" value="A" onclick="desabilitarOptions('q10'), playSound()" required>
+                    A-) Adele
+                </label><br>
+                <label><input type="radio" name="q10" value="B" onclick="desabilitarOptions('q10'), playSound()" required>
+                    B-) Demi Lovato
+                </label><br>
+                <label><input type="radio" name="q10" value="C" onclick="desabilitarOptions('q10'), playSound()" required>
+                    C-) Ed Sheeran
+                </label><br>
+                <label><input type="radio" name="q10" value="D" onclick="desabilitarOptions('q10'), playSound()" required>
+                    D-) Coldplay
+                </label><br>
+                <label><input type="radio" name="q10" value="E" onclick="desabilitarOptions('q10'), playSound()" required>
+                    E-) Bruno Mars
+                </label><br>
+            </section>
+    
+            <button type="button" id="submitQuizId" onclick="submitQuiz()">Enviar Respostas</button>
+            <button type="button" id="resetButtonId" onclick="resetQuiz()" disabled>Responder Novamente</button>
+        </form>
+        
+        <audio src="sons/goodresult-82807.mp3" id="venceuSom" preload="auto"></audio>
+        <audio src="sons/negative_beeps-6008.mp3" id="metadeSom" preload="auto"></audio>
+        <audio src="sons/losing-horn-313723.mp3" id="perdeuSom" preload="auto"></audio>
+        <audio src="sons/mouse-click-290204.mp3" id="selecionaSom" preload="auto"></audio>
+
+        <section id="resultado"></section>
+    </main>
+
+    <footer>
+        <p>Todos os Direitos reservados á Quiz Musical - Gabriela Vieira Pederneiras.</p>
+    </footer>
+    <script src="script.js"></script>
+    
+</body>
+</html>
